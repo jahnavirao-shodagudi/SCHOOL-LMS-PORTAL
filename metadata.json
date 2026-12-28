@@ -1,0 +1,6 @@
+{
+  "name": "EDUVANTA",
+  "description": "Empowering Education. Connecting Futures. A full-stack School Learning Management System connecting administrators, teachers, students, and parents across Indian CBSE, ICSE, and State Board schools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
